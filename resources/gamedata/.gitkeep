@@ -1,0 +1,2 @@
+# BotAI patch signatures are defined inline in src/BotAI/BotAI.Patches.cs
+# Place any future gamedata JSON files here

@@ -1,0 +1,176 @@
+{
+  // Each entry: signature name must match signatures.jsonc.
+  // "windows"/"linux": patch bytes to write (space-separated hex).
+  // "windowsOffset"/"linuxOffset"/"offset": bytes from signature match to patch target (default 0).
+  // "expectedOriginal"/"linuxExpectedOriginal": bytes we expect to find before patching (? = wildcard).
+
+  "HasVisitedEnemySpawn": {
+    "windows": "C6 87 20 05 00 00 01",
+    "linux": "C6 87 05 05 00 00 01",
+    "expectedOriginal": "40 88 B7 20 05 00 00",
+    "linuxExpectedOriginal": "40 88 B7 05 05 00 00"
+  },
+  "GameState_Reset": {
+    "windowsOffset": 6,
+    "windows": "0F 1F 80 00 00 00 00",
+    "linux": "0F 1F 40 00",
+    "expectedOriginal": "C7 47 0C 00 00 00 00",
+    "linuxExpectedOriginal": "44 89 77 ?"
+  },
+  "Idle_IsSafeAlwaysFalse": {
+    "windows": "EB 28",
+    "linux": "EB 28",
+    "expectedOriginal": "74 28",
+    "linuxExpectedOriginal": "74 28"
+  },
+  "EscapeFromBomb_OnEnter_NoEquipKnife": {
+    "windowsOffset": 19,
+    "windows": "C3 90 90 90 90",
+    "expectedOriginal": "E9 ? ? ? ?"
+  },
+  "EscapeFromBomb_OnUpdate_NoEquipKnife": {
+    "windowsOffset": 17,
+    "windows": "90 90 90 90 90",
+    "expectedOriginal": "E8 ? ? ? ?"
+  },
+  "EscapeFromFlames_OnEnter_NoEquipKnife": {
+    "windowsOffset": 17,
+    "windows": "90 90 90 90 90",
+    "linux": "90 90 90 90 90",
+    "expectedOriginal": "E8 ? ? ? ?",
+    "linuxExpectedOriginal": "E8 ? ? ? ?"
+  },
+  "InvestigateNoise_SkipSelfDefenseCheck": {
+    "windowsOffset": 7,
+    "windows": "90 90",
+    "expectedOriginal": "74 1E"
+  },
+  "PlantBombLookAtPriorityLow": {
+    "windows": "41 B9 00 00 00 00",
+    "expectedOriginal": "41 B9 02 00 00 00"
+  },
+  "DefuseBombLookAtPriorityLow": {
+    "windows": "41 B9 00 00 00 00",
+    "expectedOriginal": "41 B9 02 00 00 00"
+  },
+  "SprayAllDistances_FireDecision1": {
+    "windowsOffset": 11,
+    "windows": "90 90",
+    "expectedOriginal": "76 12"
+  },
+  "SprayAllDistances_FireDecision2": {
+    "windowsOffset": 4,
+    "windows": "90 90",
+    "expectedOriginal": "76 05"
+  },
+  "AttackState_SkipFireRateCheck": {
+    "windowsOffset": 7,
+    "windows": "90 90 90 90 90 90",
+    "expectedOriginal": "0F 82 87 00 00 00"
+  },
+  "AttackState_SkipSteadyFireShortcut": {
+    "windowsOffset": 5,
+    "windows": "90 90",
+    "expectedOriginal": "74 3C"
+  },
+  "AttackState_SkipZoomFireShortcut": {
+    "windowsOffset": 8,
+    "windows": "90 90",
+    "expectedOriginal": "74 15"
+  },
+  "AttackState_SkipSniperSpreadCheck": {
+    "windowsOffset": 24,
+    "windows": "90 90 90 90 90 90",
+    "expectedOriginal": "0F 86 8A 04 00 00"
+  },
+  "SprayAllDistances_ja1": {
+    "windowsOffset": 12,
+    "windows": "90 90",
+    "expectedOriginal": "77 22"
+  },
+  "SprayAllDistances_ja2": {
+    "windowsOffset": 13,
+    "windows": "90 90",
+    "expectedOriginal": "77 21"
+  },
+  "SprayAllDistances_ja3": {
+    "windowsOffset": 3,
+    "windows": "90 90",
+    "expectedOriginal": "77 17"
+  },
+  "SprayAllDistances_ja4": {
+    "windowsOffset": 11,
+    "windows": "90 90",
+    "expectedOriginal": "77 13"
+  },
+  "AttackState_SprayRangeExtend": {
+    "windowsOffset": 7,
+    "windows": "6C 6D 29 01",
+    "expectedOriginal": "? ? ? ?"
+  },
+  "AttackState_DodgeDuringReload": {
+    "windowsOffset": 12,
+    "windows": "EB 74",
+    "expectedOriginal": "76 74"
+  },
+  "SniperCrouchDodge_jb": {
+    "windowsOffset": 12,
+    "windows": "90 90",
+    "expectedOriginal": "76 74"
+  },
+  "LowSKill_JumpChance0": {
+    "windowsOffset": 13,
+    "windows": "EB 40",
+    "expectedOriginal": "76 11"
+  },
+  "AllSkill_DodgeChance100_OnOutnumberedOrSniper": {
+    "windowsOffset": 11,
+    "windows": "90 90",
+    "expectedOriginal": "76 15"
+  },
+  "DodgeChance_Flat80": {
+    "windowsOffset": 5,
+    "windows": "10",
+    "expectedOriginal": "59"
+  },
+  "AllSkill_KeepMoving_WhenSeeSniper": {
+    "windowsOffset": 7,
+    "windows": "90 90",
+    "expectedOriginal": "76 0D"
+  },
+  "AttackState_CanStrafe_jne": {
+    "windowsOffset": 10,
+    "windows": "90 90",
+    "expectedOriginal": "74 7B"
+  },
+  "SniperDodge_SkipIsSniper_DodgeA": {
+    "windowsOffset": 2,
+    "windows": "90 90",
+    "expectedOriginal": "75 6A"
+  },
+  "Vision_AlwaysWatchApproachPoints": {
+    "windowsOffset": 7,
+    "windows": "EB 25",
+    "expectedOriginal": "75 25"
+  },
+  "Vision_ApproachBody_SkipSkillCheck": {
+    "windowsOffset": 3,
+    "windows": "90 90",
+    "expectedOriginal": "76 3B"
+  },
+  "Vision_ApproachBody_SkipHidingSpotCheck": {
+    "windowsOffset": 12,
+    "windows": "90 90",
+    "expectedOriginal": "74 32"
+  },
+  "Vision_SkipIsMovingGate": {
+    "windowsOffset": 7,
+    "windows": "90 90",
+    "expectedOriginal": "77 0F"
+  },
+  "Vision_AlwaysEnterApproachBody": {
+    "windowsOffset": 2,
+    "windows": "EB 0D",
+    "expectedOriginal": "75 0D"
+  }
+}

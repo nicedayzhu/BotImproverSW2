@@ -1,0 +1,167 @@
+{
+  "HasVisitedEnemySpawn": {
+    "lib": "server",
+    "windows": "40 88 B7 20 05 00 00",
+    "linux": "40 88 B7 05 05 00 00"
+  },
+  "GameState_Reset": {
+    "lib": "server",
+    "windows": "83 7F 0C 00 74 07 C7 47 0C 00 00 00 00",
+    "linux": "44 89 77 ? F3"
+  },
+  "Idle_IsSafeAlwaysFalse": {
+    "lib": "server",
+    "windows": "74 28 33 D2 48 8B CE E8 ? ? ? ? 84 C0 75 1A",
+    "linux": "74 28 33 D2 48 8B CE E8 ? ? ? ? 84 C0 75 1A"
+  },
+  "EscapeFromBomb_OnEnter_NoEquipKnife": {
+    "lib": "server",
+    "windows": "C6 83 64 4F 00 00 00 C6 83 8C 4F 00 00 00 48 83 C4 20 5B E9",
+    "linux": ""
+  },
+  "EscapeFromBomb_OnUpdate_NoEquipKnife": {
+    "lib": "server",
+    "windows": "75 0F 48 8B 5C 24 50 48 83 C4 40 5F E9 ? ? ? ? E8 ? ? ? ?",
+    "linux": ""
+  },
+  "EscapeFromFlames_OnEnter_NoEquipKnife": {
+    "lib": "server",
+    "windows": "48 8B CB 40 88 BB 64 4F 00 00 40 88 BB 8C 4F 00 00 E8 ? ? ? ? F3 0F 10 0D",
+    "linux": "E8 ? ? ? ? F3 0F 10 46 ? 0F 2E C7 48 89 7E ? 7A ? 74 ? BA ? ? ? ? 48 8D 4E ? 41 B8 ? ? ? ? E8 ? ? ? ? F3 0F 11 7E ? F3 0F 10 46 ? 0F 2E C6 7A ? 74 ? BA ? ? ? ? 48 8D 4E ? 41 B8 ? ? ? ? E8 ? ? ? ? C7 46 ? ? ? ? ? 48 8B 5C 24 ? 48 8B 74 24 ? 0F 28 74 24 ? 0F 28 7C 24 ? 44 0F 28 44 24 ? 48 83 C4 ? 5F C3 CC CC CC CC CC CC CC CC 40 53"
+  },
+  "InvestigateNoise_SkipSelfDefenseCheck": {
+    "lib": "server",
+    "windows": "83 BB 08 53 00 00 02 74 1E",
+    "linux": ""
+  },
+  "PlantBombLookAtPriorityLow": {
+    "lib": "server",
+    "windows": "41 B9 02 00 00 00 C6 44 24 38 00 F3 0F 10 0D",
+    "linux": ""
+  },
+  "DefuseBombLookAtPriorityLow": {
+    "lib": "server",
+    "windows": "41 B9 02 00 00 00 C6 44 24 38 00 4C 8B C7",
+    "linux": ""
+  },
+  "SprayAllDistances_FireDecision1": {
+    "lib": "server",
+    "windows": "F3 0F 10 87 A0 00 00 00 0F 2F C7 76 12 48 8B 05",
+    "linux": ""
+  },
+  "SprayAllDistances_FireDecision2": {
+    "lib": "server",
+    "windows": "0F 2F 40 30 76 05 40 B5 01 EB 03 40 32 ED",
+    "linux": ""
+  },
+  "AttackState_SkipFireRateCheck": {
+    "lib": "server",
+    "windows": "0F 2F 8B AC 00 00 00 0F 82",
+    "linux": ""
+  },
+  "AttackState_SkipSteadyFireShortcut": {
+    "lib": "server",
+    "windows": "0F B6 F0 84 C0 74 3C 48 8B 4B 18 48 8B 11 FF 92 90 00 00 00",
+    "linux": ""
+  },
+  "AttackState_SkipZoomFireShortcut": {
+    "lib": "server",
+    "windows": "FF 90 A0 02 00 00 84 C0 74 15 48 8D 8B 88 00 00 00 48 89 AB",
+    "linux": ""
+  },
+  "AttackState_SkipSniperSpreadCheck": {
+    "lib": "server",
+    "windows": "41 0F 28 C8 0F 57 C0 FF 15 ? ? ? ? F3 0F 10 0D ? ? ? ? 0F 2F C8 0F 86",
+    "linux": ""
+  },
+  "SprayAllDistances_ja1": {
+    "lib": "server",
+    "windows": "0F 2F F9 F3 44 0F 10 15 ? ? ? ? 77 22",
+    "linux": ""
+  },
+  "SprayAllDistances_ja2": {
+    "lib": "server",
+    "windows": "F3 0F 10 4C AB 7C 44 0F 28 C8 0F 2F F9 77 21",
+    "linux": ""
+  },
+  "SprayAllDistances_ja3": {
+    "lib": "server",
+    "windows": "0F 2F FA 77 17 48 8B CF E8",
+    "linux": ""
+  },
+  "SprayAllDistances_ja4": {
+    "lib": "server",
+    "windows": "0F 10 94 AB 80 00 00 00 0F 2F FA 77 13 48",
+    "linux": ""
+  },
+  "AttackState_SprayRangeExtend": {
+    "lib": "server",
+    "windows": "76 0B F3 44 0F 10 05 ? ? ? ? EB 09 F3 44 0F 10 05",
+    "linux": ""
+  },
+  "AttackState_DodgeDuringReload": {
+    "lib": "server",
+    "windows": "E9 ? ? ? ? 0F 2F BB A4 00 00 00 76 74",
+    "linux": ""
+  },
+  "SniperCrouchDodge_jb": {
+    "lib": "server",
+    "windows": "0F 2F BB A4 00 00 00 0F 28 7C 24 30 76 74",
+    "linux": ""
+  },
+  "LowSKill_JumpChance0": {
+    "lib": "server",
+    "windows": "FF 90 90 00 00 00 0F 2F 05 ? ? ? ? 76 11",
+    "linux": ""
+  },
+  "AllSkill_DodgeChance100_OnOutnumberedOrSniper": {
+    "lib": "server",
+    "windows": "0F 28 F0 F3 0F 59 35 ? ? ? ? 76 15",
+    "linux": ""
+  },
+  "DodgeChance_Flat80": {
+    "lib": "server",
+    "windows": "0F 28 F0 F3 0F 59 35 ? ? ? ? 76 15",
+    "linux": ""
+  },
+  "AllSkill_KeepMoving_WhenSeeSniper": {
+    "lib": "server",
+    "windows": "0F 2F 05 ? ? ? ? 76 0D 80 BF AC 05 00 00 00 0F 85",
+    "linux": ""
+  },
+  "AttackState_CanStrafe_jne": {
+    "lib": "server",
+    "windows": "48 8B CB E8 ? ? ? ? 84 C0 74 7B",
+    "linux": ""
+  },
+  "SniperDodge_SkipIsSniper_DodgeA": {
+    "lib": "server",
+    "windows": "84 F6 75 6A 48 8B 05",
+    "linux": ""
+  },
+  "Vision_AlwaysWatchApproachPoints": {
+    "lib": "server",
+    "windows": "80 BF B1 5C 00 00 00 75 25 0F 2F",
+    "linux": ""
+  },
+  "Vision_ApproachBody_SkipSkillCheck": {
+    "lib": "server",
+    "windows": "0F 2F C7 76 3B 80 BF B1 5C 00 00 00 74 32",
+    "linux": ""
+  },
+  "Vision_ApproachBody_SkipHidingSpotCheck": {
+    "lib": "server",
+    "windows": "0F 2F C7 76 3B 80 BF B1 5C 00 00 00 74 32",
+    "linux": ""
+  },
+  "Vision_SkipIsMovingGate": {
+    "lib": "server",
+    "windows": "0F 2F 35 ? ? ? ? 77 0F 49 8B D7 48 8B CF E8",
+    "linux": ""
+  },
+  "Vision_AlwaysEnterApproachBody": {
+    "lib": "server",
+    "windows": "84 C0 75 0D 49 C7 46 08 00 00 00 00 E9",
+    "linux": ""
+  }
+}
